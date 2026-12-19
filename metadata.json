@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Khushi",
+  "description": "A thoughtful birthday surprise page from Manav for his friend Khushi, made with true friendship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
